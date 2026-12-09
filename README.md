@@ -60,3 +60,12 @@ tetap mengembalikan baris itu dan `GET /matkul` berisi 7 mata kuliah.
 Di P11 data ini hilang saat server mati; sekarang tersimpan di
 PostgreSQL. Bukti yang sama untuk API inventaris ada di
 124140013_TUGAS3_PEMWEB.pdf.
+
+## Bukti restart (Bagian 3 nomor 4)
+
+Mata kuliah IF25-21030 Kecerdasan Buatan ditambah lewat /docs (201),
+server dimatikan, lalu dinyalakan lagi: `GET /matkul/IF25-21030`
+tetap mengembalikan baris itu dan `GET /matkul` berisi 7 mata kuliah.
+Di P11 data ini hilang saat server mati; sekarang tersimpan di
+PostgreSQL. Bukti yang sama untuk API inventaris ada di
+124140013_TUGAS3_PEMWEB.pdf.
