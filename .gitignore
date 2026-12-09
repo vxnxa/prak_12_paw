@@ -1,0 +1,10 @@
+.venv/
+.venv-play/
+__pycache__/
+*.pyc
+.env
+node_modules/
+.next/
+dist/
+.DS_Store
+alembic/__pycache__/
