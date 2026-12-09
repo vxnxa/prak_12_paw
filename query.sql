@@ -41,3 +41,21 @@ VALUES
 -- Alasan: NIM dipakai sebagai penanda unik, jadi INSERT mahasiswa cukup
 -- sekali; KRS ditulis lewat subquery id supaya tidak menebak-nebak id.
 
+-- ============================================================
+-- Soal 1.3 (Bagian 1 nomor 3) — KRS lengkap semester 3, JOIN tiga tabel
+-- ============================================================
+SELECT m.nama AS mahasiswa, k.nama AS mata_kuliah, k.sks
+FROM krs
+JOIN mahasiswa m ON m.id = krs.mahasiswa_id
+JOIN matkul k ON k.id = krs.matkul_id
+WHERE krs.semester = 3
+ORDER BY m.nama, k.nama;
+
+-- Hasil (9 baris): Rani — Basis Data 3, Pengembangan Aplikasi Mobile 3,
+--   Pengembangan Aplikasi Web 3; Bima — Jaringan Komputer 3, Pengembangan
+--   Aplikasi Web 3; Sari — Basis Data 3; Sheiryzka Revania Maharani —
+--   Basis Data 3, Pengembangan Aplikasi Mobile 3, Pengembangan Aplikasi
+--   Web 3.
+-- Alasan: krs hanya menyimpan id, jadi nama mahasiswa dan nama mata
+-- kuliah harus diambil lewat JOIN ke kedua tabel induknya.
+
