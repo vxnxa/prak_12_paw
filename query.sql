@@ -20,3 +20,24 @@
 -- Alasan: skema dan data contoh dipisah supaya basis data bisa dibuat
 -- ulang dari nol kapan saja dengan dua perintah yang sama.
 
+-- ============================================================
+-- Soal 1.2 (Bagian 1 nomor 2) — Tambahkan diri sendiri, ambil tiga mata kuliah
+-- ============================================================
+-- A = 3, jadi 3 + (A mod 3) = 3 + 0 = 3 mata kuliah.
+-- Sheiryzka mengambil tiga mata kuliah yang sama dengan Rani di seed.
+INSERT INTO mahasiswa (nim, nama)
+VALUES ('124140013', 'Sheiryzka Revania Maharani');
+
+INSERT INTO krs (mahasiswa_id, matkul_id, semester)
+VALUES
+  ((SELECT id FROM mahasiswa WHERE nim = '124140013'), 1, 3),
+  ((SELECT id FROM mahasiswa WHERE nim = '124140013'), 2, 3),
+  ((SELECT id FROM mahasiswa WHERE nim = '124140013'), 3, 3);
+
+-- Bukti: SELECT * FROM mahasiswa WHERE nim = '124140013';
+--   id |    nim    |            nama
+--   4  | 124140013 | Sheiryzka Revania Maharani
+-- SELECT COUNT(*) FROM krs WHERE mahasiswa_id = 4 AND semester = 3; -> 3
+-- Alasan: NIM dipakai sebagai penanda unik, jadi INSERT mahasiswa cukup
+-- sekali; KRS ditulis lewat subquery id supaya tidak menebak-nebak id.
+
