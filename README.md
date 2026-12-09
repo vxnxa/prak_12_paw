@@ -21,7 +21,7 @@ Tugas: https://kuliah.mhabibalgifari.web.id/sesi/58
   https://github.com/ansaafrda/uts-paw), API FastAPI di `uts/app/`,
   dan website UTS di `uts/web/` yang sekarang memakai `fetch` ke API,
   bukan lagi localStorage.
-- `124140013_TUGAS3_PEMWEB.pdf` — dokumen Bagian 4 nomor 4: tautan
+- `124140013_Tugas12_PAW.pdf` — dokumen Bagian 4 nomor 4: tautan
   repo, diagram tabel, tangkapan `/docs`, dan bukti data setelah restart.
 
 ## Menjalankan
@@ -59,7 +59,7 @@ server dimatikan, lalu dinyalakan lagi: `GET /matkul/IF25-21030`
 tetap mengembalikan baris itu dan `GET /matkul` berisi 7 mata kuliah.
 Di P11 data ini hilang saat server mati; sekarang tersimpan di
 PostgreSQL. Bukti yang sama untuk API inventaris ada di
-124140013_TUGAS3_PEMWEB.pdf.
+124140013_Tugas12_PAW.pdf.
 
 ## Bukti restart (Bagian 3 nomor 4)
 
@@ -68,4 +68,4 @@ server dimatikan, lalu dinyalakan lagi: `GET /matkul/IF25-21030`
 tetap mengembalikan baris itu dan `GET /matkul` berisi 7 mata kuliah.
 Di P11 data ini hilang saat server mati; sekarang tersimpan di
 PostgreSQL. Bukti yang sama untuk API inventaris ada di
-124140013_TUGAS3_PEMWEB.pdf.
+124140013_Tugas12_PAW.pdf.
