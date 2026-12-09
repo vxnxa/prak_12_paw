@@ -59,3 +59,20 @@ ORDER BY m.nama, k.nama;
 -- Alasan: krs hanya menyimpan id, jadi nama mahasiswa dan nama mata
 -- kuliah harus diambil lewat JOIN ke kedua tabel induknya.
 
+-- ============================================================
+-- Soal 1.4 (Bagian 1 nomor 4) — Total SKS per mahasiswa di atas 6
+-- ============================================================
+SELECT m.nama AS mahasiswa, SUM(k.sks) AS total_sks
+FROM krs
+JOIN mahasiswa m ON m.id = krs.mahasiswa_id
+JOIN matkul k ON k.id = krs.matkul_id
+GROUP BY m.nama
+HAVING SUM(k.sks) > 6
+ORDER BY total_sks DESC;
+
+-- Hasil: Rani 9 SKS, Sheiryzka Revania Maharani 9 SKS.
+-- (Bima 6 dan Sari 3 tidak tampil karena tidak di atas 6.)
+-- Alasan: total dihitung dulu per mahasiswa dengan GROUP BY + SUM,
+-- baru disaring dengan HAVING — WHERE tidak bisa dipakai untuk syarat
+-- pada hasil agregat. Di hands-on syaratnya 6 + B = 7; hasilnya sama,
+-- tetap Rani dan Sheiryzka yang tampil.
