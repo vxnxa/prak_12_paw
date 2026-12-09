@@ -13,3 +13,5 @@ class Matkul(Base):
     kode: Mapped[str] = mapped_column(String(12), unique=True)
     nama: Mapped[str]
     sks: Mapped[int]
+    # Ditambahkan di Bagian 3 nomor 2 lewat migrasi Alembic.
+    deskripsi: Mapped[str | None] = mapped_column(default=None)
