@@ -1,0 +1,22 @@
+-- query.sql — Prak 12 PAW, Bagian 1
+-- Basis data: krs_124140013 (Sheiryzka Revania Maharani, NIM 124140013)
+-- Dijalankan dengan: psql -d krs_124140013 -f query.sql
+-- (CREATE DATABASE dijalankan dari psql yang tersambung ke basis data postgres)
+
+-- ============================================================
+-- Soal 1.1 (Bagian 1 nomor 1) — Buat basis data, jalankan schema.sql dan seed.sql
+-- ============================================================
+-- Di terminal, dari folder repo ini:
+--   createdb krs_124140013
+--   psql -d krs_124140013 -f schema.sql
+--   psql -d krs_124140013 -f seed.sql
+-- Hasil \dt: tiga tabel — mahasiswa, matkul, krs.
+-- SELECT * FROM matkul; menampilkan 5 mata kuliah:
+--   IF25-22014 Pengembangan Aplikasi Web (3 SKS)
+--   IF25-22017 Pengembangan Aplikasi Mobile (3 SKS)
+--   IF25-21012 Basis Data (3 SKS)
+--   IF25-21020 Jaringan Komputer (3 SKS)
+--   IF25-21099 Kerja Praktik (2 SKS)
+-- Alasan: skema dan data contoh dipisah supaya basis data bisa dibuat
+-- ulang dari nol kapan saja dengan dua perintah yang sama.
+
